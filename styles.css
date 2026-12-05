@@ -428,19 +428,6 @@ img, video { max-width: 100%; display: block; }
   aspect-ratio: 16 / 9;
   background: #0B0D24;
 }
-.screen__cap {
-  padding: 12px 18px;
-  border-top: 2px dashed var(--scr-line);
-  font-family: var(--f-zh);
-  font-size: 14px;
-  color: var(--scr-dim);
-  text-align: left;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-}
-.screen__cap strong { color: var(--cyan); }
 
 /* ---------- 卡片与对比矩阵 ---------- */
 
